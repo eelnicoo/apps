@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "link": "https://github.com/eelnicoo/apps/raw/main/TiendaIntelligent.apk",
+ "apps": [
+  {
+   "pkg": "com.humoglass.isla",
+   "name": "Isla Intelligent",
+   "about": "La isla de arriba: música, llamadas, mensajes, batería de los auriculares y desbloqueo con la cara.",
+   "icon": "icons/com.humoglass.isla.png",
+   "abis": [
+    "arm64-v8a"
+   ],
+   "releases": [
+    {
+     "code": 33,
+     "name": "1.5.6",
+     "file": "apk/IslaIntelligent-1.5.6.apk",
+     "size": 36641755,
+     "sha256": "66b4b5cb87f1a84e2ec99828bc80c1af029c2ac8884e98df27795c71b5c20bd1",
+     "minSdk": 26,
+     "date": "2026-12-23",
+     "notes": [
+      "En el coche sale solo su nombre, sin baterías de auriculares",
+      "En una llamada, toca la isla para poner el altavoz o colgar",
+      "Los códigos de verificación salen en grande y se copian con un toque"
+     ],
+     "beta": false
+    }
+   ]
+  },
+  {
+   "pkg": "com.humoglass.app",
+   "name": "Bloqueo Intelligent",
+   "about": "La pantalla de bloqueo: reloj, avisos, música y fondos.",
+   "icon": "icons/com.humoglass.app.png",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "releases": [
+    {
+     "code": 29,
+     "name": "2.13.2",
+     "file": "apk/BloqueoIntelligent-2.13.2.apk",
+     "size": 3055741,
+     "sha256": "5f168bf38689906ce50880ec9ac9f4d2d2e35339cb706fb245452bc436b26731",
+     "minSdk": 26,
+     "date": "2026-12-23",
+     "notes": [
+      "Al actualizarse de noche, por la mañana sigue saliendo esta pantalla de bloqueo",
+      "Los mensajes tapados enseñan solo la app y su logo"
+     ],
+     "beta": false
+    }
+   ]
+  },
+  {
+   "pkg": "com.humoglass.tienda",
+   "name": "Tienda Intelligent",
+   "about": "Esta app: pone las demás y las actualiza sola.",
+   "icon": "icons/com.humoglass.tienda.png",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "releases": [
+    {
+     "code": 1,
+     "name": "1.0.0",
+     "file": "apk/TiendaIntelligent-1.0.0.apk",
+     "size": 828176,
+     "sha256": "cb680593bc2651125d8d313c4dc9a80fb444facf4a78bd5a06077b8527faa0be",
+     "minSdk": 26,
+     "date": "2026-12-23",
+     "notes": [
+      "La primera versión"
+     ],
+     "beta": false
+    }
+   ]
+  }
+ ]
+}
