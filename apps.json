@@ -69,11 +69,11 @@
    ],
    "releases": [
     {
-     "code": 1,
-     "name": "1.0.0",
-     "file": "apk/TiendaIntelligent-1.0.0.apk",
-     "size": 828176,
-     "sha256": "cb680593bc2651125d8d313c4dc9a80fb444facf4a78bd5a06077b8527faa0be",
+     "code": 2,
+     "name": "1.0.1",
+     "file": "apk/TiendaIntelligent-1.0.1.apk",
+     "size": 828172,
+     "sha256": "98522a22d0d16063068bc467bff02b901529abbfef345c139ce5d8bc4406ffa9",
      "minSdk": 26,
      "date": "2026-12-23",
      "notes": [
