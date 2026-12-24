@@ -108,20 +108,6 @@
       "Preparada para Teléfono, la app para llamar (necesita Android 14 o más nuevo)",
       "Durante una llamada no toca la app con la que estás hablando"
      ],
-     "beta": true
-    },
-    {
-     "code": 5,
-     "name": "1.1.2",
-     "file": "apk/TiendaIntelligent-1.1.2.apk",
-     "size": 828176,
-     "sha256": "b2212519945d57be30984d2f6a404828d5fc88353d7a93502d479b3662f588b5",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "Cuando sale una versión nueva te llega un aviso: lo tocas y se actualiza",
-      "De noche, el aviso llega sin sonar"
-     ],
      "beta": false
     }
    ]
