@@ -23,21 +23,6 @@
       "La batería de cada auricular sale en su sitio, también con los JBL",
       "La de la funda se busca nada más conectarlos"
      ],
-     "beta": true
-    },
-    {
-     "code": 33,
-     "name": "1.5.6",
-     "file": "apk/IslaIntelligent-1.5.6.apk",
-     "size": 36641755,
-     "sha256": "66b4b5cb87f1a84e2ec99828bc80c1af029c2ac8884e98df27795c71b5c20bd1",
-     "minSdk": 26,
-     "date": "2026-12-23",
-     "notes": [
-      "En el coche sale solo su nombre, sin baterías de auriculares",
-      "En una llamada, toca la isla para poner el altavoz o colgar",
-      "Los códigos de verificación salen en grande y se copian con un toque"
-     ],
      "beta": false
     }
    ]
