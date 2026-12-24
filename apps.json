@@ -12,6 +12,20 @@
    ],
    "releases": [
     {
+     "code": 36,
+     "name": "1.5.9",
+     "file": "apk/IslaIntelligent-1.5.9.apk",
+     "size": 36641755,
+     "sha256": "ed1129284a1ca22b606a219f00a08f6bf47e4ce79c57e10d9d795de318f25294",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "La batería de los altavoces JBL (Charge, Flip…): sale al conectarlos y, si mantienes pulsada la isla, debajo de la del móvil",
+      "Avisa en rojo cuando al altavoz le queda un 20 % y un 10 %"
+     ],
+     "beta": true
+    },
+    {
      "code": 35,
      "name": "1.5.8",
      "file": "apk/IslaIntelligent-1.5.8.apk",
