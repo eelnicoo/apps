@@ -22,20 +22,6 @@
      "notes": [
       "Si paras la música y cierras su app (o la quitas de recientes), la canción desaparece al momento de la isla y de Bloqueo Intelligent"
      ],
-     "beta": true
-    },
-    {
-     "code": 37,
-     "name": "1.5.10",
-     "file": "apk/IslaIntelligent-1.5.10.apk",
-     "size": 36641751,
-     "sha256": "590d16d002cf119e890b1a1a1fe7b1e5ea5033bc063d269f32c2c7b543bf7e54",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "La batería de los altavoces JBL (Charge, Flip…): sale al conectarlos, al mantener pulsada la isla y en los anillos de Bloqueo Intelligent",
-      "Avisa en rojo cuando al altavoz le queda un 20 % y un 10 %"
-     ],
      "beta": false
     }
    ]
@@ -63,19 +49,6 @@
      "notes": [
       "Al cerrar la app de música con la canción parada, vuelve al momento el bloqueo normal (con Isla Intelligent 1.5.11)",
       "Una canción que no has llegado a poner ya no sale en el bloqueo"
-     ],
-     "beta": true
-    },
-    {
-     "code": 30,
-     "name": "2.13.3",
-     "file": "apk/BloqueoIntelligent-2.13.3.apk",
-     "size": 3055737,
-     "sha256": "7f0e138c2ab87ddc6b83cdd041e2f8798b0b1ea0dd24a2a23793edf5c534e187",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "En los anillos de debajo de la hora sale también la batería del altavoz JBL que tengas conectado (con Isla Intelligent 1.5.10)"
      ],
      "beta": false
     }
