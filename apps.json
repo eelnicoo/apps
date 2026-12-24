@@ -152,15 +152,16 @@
    ],
    "releases": [
     {
-     "code": 42,
-     "name": "1.12.5",
-     "file": "apk/Telefono-1.12.5.apk",
+     "code": 43,
+     "name": "1.12.6",
+     "file": "apk/Telefono-1.12.6.apk",
      "size": 25172373,
-     "sha256": "7115b1d5377c7f1ecdf4e5bf9de98e78ae6462289bf70fc6aaa9a8a56370c4ed",
+     "sha256": "fa0bba4121f1eb7f5c41c20a6e12754f0ca925134575fa7979a5662554f524c3",
      "minSdk": 34,
      "date": "2026-12-24",
      "notes": [
-      "Arreglado que a veces, al llamar, se quedaba el altavoz puesto y no se oía nada",
+      "Las llamadas empiezan siempre sin altavoz: si se enciende solo, lo quita",
+      "Arreglado que a veces, al llamar, no se oía nada",
       "Botón «Copiar informe de audio» en Ajustes › Grabación de llamadas"
      ],
      "beta": true
