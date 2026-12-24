@@ -12,6 +12,20 @@
    ],
    "releases": [
     {
+     "code": 34,
+     "name": "1.5.7",
+     "file": "apk/IslaIntelligent-1.5.7.apk",
+     "size": 36641755,
+     "sha256": "08c68d22a24ae047d14dbc7ac5ddccf1663cfb8c903ba57aa5b39d37356f7fcf",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "La batería de cada auricular sale en su sitio, también con los JBL",
+      "La de la funda se busca nada más conectarlos"
+     ],
+     "beta": true
+    },
+    {
      "code": 33,
      "name": "1.5.6",
      "file": "apk/IslaIntelligent-1.5.6.apk",
