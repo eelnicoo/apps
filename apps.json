@@ -12,16 +12,17 @@
    ],
    "releases": [
     {
-     "code": 39,
-     "name": "1.5.12",
-     "file": "apk/IslaIntelligent-1.5.12.apk",
+     "code": 40,
+     "name": "1.5.13",
+     "file": "apk/IslaIntelligent-1.5.13.apk",
      "size": 36641751,
-     "sha256": "67399b899a059983184af5282610aae3f7e7bfd5d9cbf68dafd8d259b6452ab1",
+     "sha256": "c52a5c4cbc04aa99ae3ae5d50705a9917c6a9c2ac2689376c1f7af9545be087e",
      "minSdk": 26,
      "date": "2026-12-24",
      "notes": [
-      "Arreglado: si pasas muchas apps en recientes, la canción parada ya no desaparece como si hubieras cerrado su app",
-      "«Cerrar todo», en recientes, cuenta siempre como cerrar la app de música"
+      "Importante, seguridad: Face ID podía quedarse con la cara de otra persona y dejarle entrar. Ya no aprende caras y olvida las que tenía",
+      "Face ID pide más parecido que antes",
+      "Pasar muchas apps en recientes ya no quita la canción parada"
      ],
      "beta": true
     },
