@@ -82,5 +82,33 @@
     }
    ]
   }
- ]
+ ],
+ "mia": {
+  "pkg": "com.humoglass.tienda",
+  "name": "Tienda Intelligent",
+  "about": "Esta app: pone las demás y las actualiza sola.",
+  "icon": "icons/com.humoglass.tienda.png",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "releases": [
+   {
+    "code": 3,
+    "name": "1.1.0-mia",
+    "file": "apk/TiendaIntelligent-1.1.0-mia.apk",
+    "size": 844612,
+    "sha256": "63ba2a94bd45609e41bec7abe82c0c7a5c8d270d70813ba95a834ca8c4e45a88",
+    "minSdk": 26,
+    "date": "2026-12-24",
+    "notes": [
+     "Versiones de prueba encendidas de serie",
+     "«Para los demás»: pon para todos una versión de prueba con un toque"
+    ],
+    "beta": false
+   }
+  ]
+ }
 }
