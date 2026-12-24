@@ -96,16 +96,16 @@
   ],
   "releases": [
    {
-    "code": 3,
-    "name": "1.1.0-mia",
-    "file": "apk/TiendaIntelligent-1.1.0-mia.apk",
-    "size": 844612,
-    "sha256": "63ba2a94bd45609e41bec7abe82c0c7a5c8d270d70813ba95a834ca8c4e45a88",
+    "code": 4,
+    "name": "1.1.1-mia",
+    "file": "apk/TiendaIntelligent-1.1.1-mia.apk",
+    "size": 860996,
+    "sha256": "ab05b1ebc3919bca10596eacd36b8883b3e542d366377d6cb187c30c6ee655cf",
     "minSdk": 26,
     "date": "2026-12-24",
     "notes": [
-     "Versiones de prueba encendidas de serie",
-     "«Para los demás»: pon para todos una versión de prueba con un toque"
+     "Te avisa en cuanto sale una versión nueva: ahora mira cada 15 minutos, y antes cada 6 horas",
+     "El aviso se va solo cuando la pones"
     ],
     "beta": false
    }
