@@ -22,22 +22,6 @@
      "notes": [
       "El código de verificación se queda 5 segundos más en la isla, para que te dé tiempo a copiarlo"
      ],
-     "beta": true
-    },
-    {
-     "code": 41,
-     "name": "1.6.0",
-     "file": "apk/IslaIntelligent-1.6.0.apk",
-     "size": 44860723,
-     "sha256": "ce36a55823ffdf7bcc661859d08088043cf2da7efa5fd0fef009a5a0d7ffd9e3",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "Importante, seguridad: Face ID podía quedarse con la cara de otra persona y dejarle entrar. Ya no aprende caras y olvida las que tenía",
-      "Reconocimiento nuevo, que confunde mucho menos a la gente. Para usarlo, abre Isla Intelligent y, en Face ID, toca «Rehacer cara» (10 segundos)",
-      "Para cambiar la cara o el PIN del Face ID hay que poner antes la huella o el PIN del móvil",
-      "Pasar muchas apps en recientes ya no quita la canción parada"
-     ],
      "beta": false
     }
    ]
