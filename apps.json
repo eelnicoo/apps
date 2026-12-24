@@ -12,6 +12,19 @@
    ],
    "releases": [
     {
+     "code": 38,
+     "name": "1.5.11",
+     "file": "apk/IslaIntelligent-1.5.11.apk",
+     "size": 36641747,
+     "sha256": "4dbd87234848d21a98d88693faf84f6d3c8bb17cb35e1c2d19ee2b2a7a6952a0",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "Si paras la música y cierras su app (o la quitas de recientes), la canción desaparece al momento de la isla y de Bloqueo Intelligent"
+     ],
+     "beta": true
+    },
+    {
      "code": 37,
      "name": "1.5.10",
      "file": "apk/IslaIntelligent-1.5.10.apk",
@@ -39,6 +52,20 @@
     "x86_64"
    ],
    "releases": [
+    {
+     "code": 31,
+     "name": "2.13.4",
+     "file": "apk/BloqueoIntelligent-2.13.4.apk",
+     "size": 3055741,
+     "sha256": "ee6882758901fa78fbc130c2c0c35f84b98db835b679327fe17263ee58a9426f",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "Al cerrar la app de música con la canción parada, vuelve al momento el bloqueo normal (con Isla Intelligent 1.5.11)",
+      "Una canción que no has llegado a poner ya no sale en el bloqueo"
+     ],
+     "beta": true
+    },
     {
      "code": 30,
      "name": "2.13.3",
