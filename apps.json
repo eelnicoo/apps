@@ -12,16 +12,17 @@
    ],
    "releases": [
     {
-     "code": 40,
-     "name": "1.5.13",
-     "file": "apk/IslaIntelligent-1.5.13.apk",
-     "size": 36641751,
-     "sha256": "c52a5c4cbc04aa99ae3ae5d50705a9917c6a9c2ac2689376c1f7af9545be087e",
+     "code": 41,
+     "name": "1.6.0",
+     "file": "apk/IslaIntelligent-1.6.0.apk",
+     "size": 44860723,
+     "sha256": "ce36a55823ffdf7bcc661859d08088043cf2da7efa5fd0fef009a5a0d7ffd9e3",
      "minSdk": 26,
      "date": "2026-12-24",
      "notes": [
       "Importante, seguridad: Face ID podía quedarse con la cara de otra persona y dejarle entrar. Ya no aprende caras y olvida las que tenía",
-      "Face ID pide más parecido que antes",
+      "Reconocimiento nuevo, que confunde mucho menos a la gente. Para usarlo, abre Isla Intelligent y, en Face ID, toca «Rehacer cara» (10 segundos)",
+      "Para cambiar la cara o el PIN del Face ID hay que poner antes la huella o el PIN del móvil",
       "Pasar muchas apps en recientes ya no quita la canción parada"
      ],
      "beta": true
