@@ -23,20 +23,6 @@
       "La batería de los altavoces JBL (Charge, Flip…): sale al conectarlos, al mantener pulsada la isla y en los anillos de Bloqueo Intelligent",
       "Avisa en rojo cuando al altavoz le queda un 20 % y un 10 %"
      ],
-     "beta": true
-    },
-    {
-     "code": 35,
-     "name": "1.5.8",
-     "file": "apk/IslaIntelligent-1.5.8.apk",
-     "size": 36641755,
-     "sha256": "d6aa323bf00a5645ccd56e9364de43c0dff362d2e9e37af76213a52b305b1d22",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "A oscuras, al abrir una app con Face ID, los bordes se encienden siempre que hace falta para verte la cara",
-      "Si no te ve y tocas para que vuelva a mirar, la luz sale desde el principio"
-     ],
      "beta": false
     }
    ]
@@ -63,20 +49,6 @@
      "date": "2026-12-24",
      "notes": [
       "En los anillos de debajo de la hora sale también la batería del altavoz JBL que tengas conectado (con Isla Intelligent 1.5.10)"
-     ],
-     "beta": true
-    },
-    {
-     "code": 29,
-     "name": "2.13.2",
-     "file": "apk/BloqueoIntelligent-2.13.2.apk",
-     "size": 3055741,
-     "sha256": "5f168bf38689906ce50880ec9ac9f4d2d2e35339cb706fb245452bc436b26731",
-     "minSdk": 26,
-     "date": "2026-12-23",
-     "notes": [
-      "Al actualizarse de noche, por la mañana sigue saliendo esta pantalla de bloqueo",
-      "Los mensajes tapados enseñan solo la app y su logo"
      ],
      "beta": false
     }
