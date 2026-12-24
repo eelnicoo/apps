@@ -39,6 +39,20 @@
    ],
    "releases": [
     {
+     "code": 32,
+     "name": "2.13.5",
+     "file": "apk/BloqueoIntelligent-2.13.5.apk",
+     "size": 3055741,
+     "sha256": "baf3f50848b738896dd3bb4c2b6016d5ddde93198087b647c535532420c2e787",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "La canción sale siempre en grande: si tocas la carátula se hace pequeña, pero solo hasta que se apaga la pantalla",
+      "Para tenerla siempre pequeña: Ajustes, «Carátula a pantalla completa»"
+     ],
+     "beta": true
+    },
+    {
      "code": 31,
      "name": "2.13.4",
      "file": "apk/BloqueoIntelligent-2.13.4.apk",
