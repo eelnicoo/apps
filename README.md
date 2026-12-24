@@ -11,7 +11,7 @@ Aquí están las apps, listas para instalar, y **Tienda Intelligent**, que las p
 
 Si ya tenías alguna, no hay que quitarla: toca «Activar» (o «Actualizar») una vez en cada una y no se pierde nada.
 
-Desde ese momento se actualizan solas, sin preguntar, cuando no estás usando el móvil. Hace falta Android 12 o más nuevo; en los de antes, la tienda avisa y solo hay que tocar.
+Desde ese momento, cuando sale una versión nueva te llega un aviso: lo tocas y se actualiza. Si no lo tocas, se pone sola cuando no estés usando el móvil. Para eso hace falta Android 12 o más nuevo; en los de antes, hay que tocar el aviso.
 
 ## Qué hay
 

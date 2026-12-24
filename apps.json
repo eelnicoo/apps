@@ -68,15 +68,16 @@
    ],
    "releases": [
     {
-     "code": 2,
-     "name": "1.0.1",
-     "file": "apk/TiendaIntelligent-1.0.1.apk",
-     "size": 828172,
-     "sha256": "98522a22d0d16063068bc467bff02b901529abbfef345c139ce5d8bc4406ffa9",
+     "code": 5,
+     "name": "1.1.2",
+     "file": "apk/TiendaIntelligent-1.1.2.apk",
+     "size": 828176,
+     "sha256": "b2212519945d57be30984d2f6a404828d5fc88353d7a93502d479b3662f588b5",
      "minSdk": 26,
-     "date": "2026-12-23",
+     "date": "2026-12-24",
      "notes": [
-      "La primera versión"
+      "Cuando sale una versión nueva te llega un aviso: lo tocas y se actualiza",
+      "De noche, el aviso llega sin sonar"
      ],
      "beta": false
     }
@@ -96,16 +97,15 @@
   ],
   "releases": [
    {
-    "code": 4,
-    "name": "1.1.1-mia",
-    "file": "apk/TiendaIntelligent-1.1.1-mia.apk",
+    "code": 5,
+    "name": "1.1.2-mia",
+    "file": "apk/TiendaIntelligent-1.1.2-mia.apk",
     "size": 860996,
-    "sha256": "ab05b1ebc3919bca10596eacd36b8883b3e542d366377d6cb187c30c6ee655cf",
+    "sha256": "ea7100b749fbcaaa86bb62e5f3d4cee7c387f7210e80300c7e1f905eff3872aa",
     "minSdk": 26,
     "date": "2026-12-24",
     "notes": [
-     "Te avisa en cuanto sale una versión nueva: ahora mira cada 15 minutos, y antes cada 6 horas",
-     "El aviso se va solo cuando la pones"
+     "A los demás también les llega un aviso en cuanto tocas «Para todos»"
     ],
     "beta": false
    }
