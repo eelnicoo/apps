@@ -97,6 +97,20 @@
    ],
    "releases": [
     {
+     "code": 6,
+     "name": "1.1.3",
+     "file": "apk/TiendaIntelligent-1.1.3.apk",
+     "size": 828176,
+     "sha256": "24d0da28f5396654ebe11ec9f0181e1164ce8503263b35334c2276c768889511",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "Preparada para Teléfono, la app para llamar (necesita Android 14 o más nuevo)",
+      "Durante una llamada no toca la app con la que estás hablando"
+     ],
+     "beta": true
+    },
+    {
      "code": 5,
      "name": "1.1.2",
      "file": "apk/TiendaIntelligent-1.1.2.apk",
@@ -126,18 +140,46 @@
   ],
   "releases": [
    {
-    "code": 5,
-    "name": "1.1.2-mia",
-    "file": "apk/TiendaIntelligent-1.1.2-mia.apk",
+    "code": 6,
+    "name": "1.1.3-mia",
+    "file": "apk/TiendaIntelligent-1.1.3-mia.apk",
     "size": 860996,
-    "sha256": "ea7100b749fbcaaa86bb62e5f3d4cee7c387f7210e80300c7e1f905eff3872aa",
+    "sha256": "655b6a66dc80fc69a93c3f2b5373e42c3145a0b6376815db58446e6014be7757",
     "minSdk": 26,
     "date": "2026-12-24",
     "notes": [
-     "A los demás también les llega un aviso en cuanto tocas «Para todos»"
+     "Teléfono ya está en la tienda. Si la tienes, toca «Activar» y desde ahí se actualiza como las demás",
+     "Durante una llamada no toca la app con la que estás hablando"
     ],
     "beta": false
    }
   ]
- }
+ },
+ "otras": [
+  {
+   "pkg": "com.eelnicoo.telefono",
+   "name": "Teléfono",
+   "about": "Para llamar: teclado, recientes, contactos y su propia pantalla de llamada.",
+   "icon": "icons/com.eelnicoo.telefono.png",
+   "abis": [
+    "arm64-v8a"
+   ],
+   "releases": [
+    {
+     "code": 42,
+     "name": "1.12.5",
+     "file": "apk/Telefono-1.12.5.apk",
+     "size": 25172373,
+     "sha256": "7115b1d5377c7f1ecdf4e5bf9de98e78ae6462289bf70fc6aaa9a8a56370c4ed",
+     "minSdk": 34,
+     "date": "2026-12-24",
+     "notes": [
+      "Arreglado que a veces, al llamar, se quedaba el altavoz puesto y no se oía nada",
+      "Botón «Copiar informe de audio» en Ajustes › Grabación de llamadas"
+     ],
+     "beta": true
+    }
+   ]
+  }
+ ]
 }

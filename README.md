@@ -19,6 +19,7 @@ Desde ese momento, cuando sale una versión nueva te llega un aviso: lo tocas y 
 |---|---|---|
 | <img src="icons/com.humoglass.isla.png" width="48" alt=""> | **Isla Intelligent** | La isla de arriba: música, llamadas, mensajes, batería de los auriculares y desbloqueo con la cara |
 | <img src="icons/com.humoglass.app.png" width="48" alt=""> | **Bloqueo Intelligent** | La pantalla de bloqueo: reloj, avisos, música y fondos |
+| <img src="icons/com.eelnicoo.telefono.png" width="48" alt=""> | **Teléfono** | Para llamar: teclado, recientes, contactos y su propia pantalla de llamada. Necesita Android 14 o más nuevo |
 | <img src="icons/com.humoglass.tienda.png" width="48" alt=""> | **Tienda Intelligent** | Pone las demás y las actualiza |
 
 ## Por si te lo preguntas
