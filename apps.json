@@ -53,20 +53,6 @@
       "La canción sale siempre en grande: si tocas la carátula se hace pequeña, pero solo hasta que se apaga la pantalla",
       "Para tenerla siempre pequeña: Ajustes, «Carátula a pantalla completa»"
      ],
-     "beta": true
-    },
-    {
-     "code": 31,
-     "name": "2.13.4",
-     "file": "apk/BloqueoIntelligent-2.13.4.apk",
-     "size": 3055741,
-     "sha256": "ee6882758901fa78fbc130c2c0c35f84b98db835b679327fe17263ee58a9426f",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "Al cerrar la app de música con la canción parada, vuelve al momento el bloqueo normal (con Isla Intelligent 1.5.11)",
-      "Una canción que no has llegado a poner ya no sale en el bloqueo"
-     ],
      "beta": false
     }
    ]
