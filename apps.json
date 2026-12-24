@@ -25,19 +25,6 @@
       "Para cambiar la cara o el PIN del Face ID hay que poner antes la huella o el PIN del móvil",
       "Pasar muchas apps en recientes ya no quita la canción parada"
      ],
-     "beta": true
-    },
-    {
-     "code": 38,
-     "name": "1.5.11",
-     "file": "apk/IslaIntelligent-1.5.11.apk",
-     "size": 36641747,
-     "sha256": "4dbd87234848d21a98d88693faf84f6d3c8bb17cb35e1c2d19ee2b2a7a6952a0",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "Si paras la música y cierras su app (o la quitas de recientes), la canción desaparece al momento de la isla y de Bloqueo Intelligent"
-     ],
      "beta": false
     }
    ]
