@@ -12,6 +12,20 @@
    ],
    "releases": [
     {
+     "code": 39,
+     "name": "1.5.12",
+     "file": "apk/IslaIntelligent-1.5.12.apk",
+     "size": 36641751,
+     "sha256": "67399b899a059983184af5282610aae3f7e7bfd5d9cbf68dafd8d259b6452ab1",
+     "minSdk": 26,
+     "date": "2026-12-24",
+     "notes": [
+      "Arreglado: si pasas muchas apps en recientes, la canción parada ya no desaparece como si hubieras cerrado su app",
+      "«Cerrar todo», en recientes, cuenta siempre como cerrar la app de música"
+     ],
+     "beta": true
+    },
+    {
      "code": 38,
      "name": "1.5.11",
      "file": "apk/IslaIntelligent-1.5.11.apk",
