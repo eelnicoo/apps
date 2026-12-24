@@ -23,20 +23,6 @@
       "A oscuras, al abrir una app con Face ID, los bordes se encienden siempre que hace falta para verte la cara",
       "Si no te ve y tocas para que vuelva a mirar, la luz sale desde el principio"
      ],
-     "beta": true
-    },
-    {
-     "code": 34,
-     "name": "1.5.7",
-     "file": "apk/IslaIntelligent-1.5.7.apk",
-     "size": 36641755,
-     "sha256": "08c68d22a24ae047d14dbc7ac5ddccf1663cfb8c903ba57aa5b39d37356f7fcf",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "La batería de cada auricular sale en su sitio, también con los JBL",
-      "La de la funda se busca nada más conectarlos"
-     ],
      "beta": false
     }
    ]
