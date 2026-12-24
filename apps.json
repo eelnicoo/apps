@@ -140,6 +140,35 @@
      "beta": false
     }
    ]
+  },
+  {
+   "pkg": "dev.nico.marea",
+   "name": "Marea",
+   "about": "La barra de volumen: Sonido, Vibración y Silencio encima, y los demás volúmenes en la flecha.",
+   "icon": "icons/dev.nico.marea.png",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "releases": [
+    {
+     "code": 5,
+     "name": "2.1.1",
+     "file": "apk/Marea-2.1.1.apk",
+     "size": 1409960,
+     "sha256": "a21ab9e5d6f71f8d75ef67d5f95711bcf3b574330986834443f5415ff2e83de4",
+     "minSdk": 31,
+     "date": "2026-12-24",
+     "notes": [
+      "Logo nuevo de neón, a juego con las demás",
+      "Arreglado: con el móvil muy cargado, el volumen podía seguir subiendo solo después de soltar el botón",
+      "Desde ahora se actualiza desde la tienda"
+     ],
+     "beta": true
+    }
+   ]
   }
  ]
 }
