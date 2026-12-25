@@ -29,19 +29,6 @@
       "Las apps con Face ID se tapan desde que las tocas: ya no se ven un instante al entrar",
       "El escudo de la VPN sale también si la VPN deja apps fuera, como puede hacer Proton VPN"
      ],
-     "beta": true
-    },
-    {
-     "code": 42,
-     "name": "1.6.1",
-     "file": "apk/IslaIntelligent-1.6.1.apk",
-     "size": 44860723,
-     "sha256": "fbaa251a0a52c89b7880dc351ab8a57fefe8fd125151e8aee76eded04e41cbab",
-     "minSdk": 26,
-     "date": "2026-12-24",
-     "notes": [
-      "El código de verificación se queda 5 segundos más en la isla, para que te dé tiempo a copiarlo"
-     ],
      "beta": false
     }
    ]
