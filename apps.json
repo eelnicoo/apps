@@ -12,16 +12,17 @@
    ],
    "releases": [
     {
-     "code": 43,
-     "name": "1.7.0",
-     "file": "apk/IslaIntelligent-1.7.0.apk",
+     "code": 44,
+     "name": "1.8.0",
+     "file": "apk/IslaIntelligent-1.8.0.apk",
      "size": 44893515,
-     "sha256": "629601669c85c03600ed532f35defc929023828b650e805f6eeed4cafe4e1ac7",
+     "sha256": "41788325b4e6dada4d28553e12fc5532439e75a656c5dbfc06689a9d3ea55886",
      "minSdk": 26,
      "date": "2026-12-25",
      "notes": [
-      "La pantalla no se apaga mientras la miras, como en el iPhone",
-      "Avisa antes de apagarse: se oscurece unos segundos para que te dé tiempo a tocarla",
+      "Al grabar la pantalla, la isla enseña el punto rojo y el tiempo, como en el iPhone. Tócala y sale el botón para detenerla",
+      "Al acabar avisa de que está guardada: tócalo para ver el vídeo",
+      "La pantalla no se apaga mientras la miras, y se oscurece unos segundos antes de apagarse",
       "Si el Face ID falla 5 veces seguidas, sale «Móvil bloqueado»: 30 segundos, y cada vez más",
       "Las apps con Face ID se tapan desde que las tocas: ya no se ven un instante al entrar",
       "El escudo de la VPN sale también si la VPN deja apps fuera, como puede hacer Proton VPN"
