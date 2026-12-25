@@ -12,14 +12,16 @@
    ],
    "releases": [
     {
-     "code": 44,
-     "name": "1.8.0",
-     "file": "apk/IslaIntelligent-1.8.0.apk",
+     "code": 45,
+     "name": "1.8.1",
+     "file": "apk/IslaIntelligent-1.8.1.apk",
      "size": 44893515,
-     "sha256": "41788325b4e6dada4d28553e12fc5532439e75a656c5dbfc06689a9d3ea55886",
+     "sha256": "93eb02d117c64df7742b179e7bc150195f58b1ecf9566b0ad24a2a6efe4b6adf",
      "minSdk": 26,
      "date": "2026-12-25",
      "notes": [
+      "La pantalla ya no se apaga mientras miras una canción con vídeo, ni con el móvil tumbado",
+      "Al grabar la pantalla, el tiempo de la isla va a la par que el de Android",
       "Al grabar la pantalla, la isla enseña el punto rojo y el tiempo, como en el iPhone. Tócala y sale el botón para detenerla",
       "Al acabar avisa de que está guardada: tócalo para ver el vídeo",
       "La pantalla no se apaga mientras la miras, y se oscurece unos segundos antes de apagarse",
