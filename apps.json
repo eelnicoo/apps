@@ -12,18 +12,18 @@
    ],
    "releases": [
     {
-     "code": 49,
-     "name": "1.9.3",
-     "file": "apk/IslaIntelligent-1.9.3.apk",
-     "size": 44975435,
-     "sha256": "5edd3db6951890222a3c1969454d7dd0e799149fd652356c4137087108ca21be",
+     "code": 50,
+     "name": "1.9.4",
+     "file": "apk/IslaIntelligent-1.9.4.apk",
+     "size": 44942667,
+     "sha256": "7d902b072883d3e61953567f97e6405272c34396081f2bb1156555248731de1a",
      "minSdk": 26,
      "date": "2026-12-26",
      "notes": [
       "Suena la alarma, un temporizador o te llaman, miras el móvil y el volumen baja solo, como en el iPhone. Se quita en los ajustes",
       "Al conectar los auriculares salen en 3D dando vueltas, y luego cada uno va a su anillo de batería",
       "La bola de Gemini se parece más a la de Siri: es de cristal y, mientras piensa, la rodea un neón de colores",
-      "En «recientes», las apps con Face ID ya no se ven al ir rápido de un lado a otro ni al volver hacia atrás",
+      "Las apps con Face ID vuelven a verse normales en «recientes»: taparlas ahí iba mal. Al entrar te siguen pidiendo la cara",
       "Al abrir el teclado dentro de una app con Face ID, ya no se vuelve a bloquear",
       "Un ajuste nuevo, «Mismo tamaño de isla que el del iPhone»: cuando está parada, mide lo mismo. Está en «Tamaño y posición»"
      ],
