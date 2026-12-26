@@ -12,20 +12,21 @@
    ],
    "releases": [
     {
-     "code": 46,
-     "name": "1.9.0",
-     "file": "apk/IslaIntelligent-1.9.0.apk",
+     "code": 47,
+     "name": "1.9.1",
+     "file": "apk/IslaIntelligent-1.9.1.apk",
      "size": 44942667,
-     "sha256": "a35a4d01229d023458763b5d2b3af9300e7d744bb3eb9da0f50a728087853e24",
+     "sha256": "8c9a73cc8a92b0f1c95b9ce81a4cc591c985f700dbffa3bd8a78f680a89abad9",
      "minSdk": 26,
      "date": "2026-12-26",
      "notes": [
       "Dos cosas a la vez con su tiempo: por ejemplo, la música y al lado el temporizador con lo que le queda",
       "Descargas y envíos: un anillo que se va llenando. Al acabar, toca la isla y se abre el archivo",
       "Un aviso corto al poner y quitar No molestar y el modo avión",
-      "Gemini es una bola de luz que sale de la isla y se mueve con su voz",
+      "Gemini es una bola de luz que sale de la isla solo mientras te escucha o te contesta, y se mueve con su voz y con la tuya",
+      "Para moverse con tu voz, la isla usa el micrófono a la vez que Gemini y lo suelta con él. No guarda nada, y se puede apagar",
       "Al grabar la pantalla, la isla va de la hora a la batería y tapa el contador rojo de Android. Tócala y sale el botón para detenerla",
-      "Las apps con Face ID salen difuminadas también en «recientes»"
+      "Las apps con Face ID salen difuminadas también en «recientes», y se mueven con su tarjeta"
      ],
      "beta": true
     },
