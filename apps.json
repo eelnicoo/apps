@@ -12,6 +12,21 @@
    ],
    "releases": [
     {
+     "code": 48,
+     "name": "1.9.2",
+     "file": "apk/IslaIntelligent-1.9.2.apk",
+     "size": 44959051,
+     "sha256": "838d97c1f97ea2307665ac41b4e99e4f85781ab3a30f5f334e5c71a7ed48c8bb",
+     "minSdk": 26,
+     "date": "2026-12-26",
+     "notes": [
+      "En «recientes», las apps con Face ID ya no asoman al deslizar rápido ni al pasarte del final, y llevan siempre su nombre en la esquina",
+      "La bola de Gemini se parece más a la de Siri: es de cristal, con la luz en medio, y mientras piensa salen unos puntitos girando",
+      "Un ajuste nuevo, «Mismo tamaño de isla que el del iPhone»: cuando está parada, mide lo mismo. Está en «Tamaño y posición»"
+     ],
+     "beta": true
+    },
+    {
      "code": 47,
      "name": "1.9.1",
      "file": "apk/IslaIntelligent-1.9.1.apk",
