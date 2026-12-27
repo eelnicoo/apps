@@ -24,25 +24,6 @@
       "Mientras te están llamando no mira, y en una videollamada espera a que la cámara quede libre para no cortarte la imagen",
       "Cuando sale el bloqueo de Android en vez de Bloqueo Intelligent, al deslizar también se pone el PIN solo"
      ],
-     "beta": true
-    },
-    {
-     "code": 51,
-     "name": "1.9.5",
-     "file": "apk/IslaIntelligent-1.9.5.apk",
-     "size": 44942667,
-     "sha256": "7402a883236a6186b64f31f04312b854e8972ecc1a60c48020a76ca45e603bbf",
-     "minSdk": 26,
-     "date": "2026-12-27",
-     "notes": [
-      "En una llamada, la isla va de la hora a la batería y tapa el contador que pone Android, como al grabar la pantalla",
-      "Suena la alarma, un temporizador o te llaman, miras el móvil y el volumen baja solo, como en el iPhone. Se quita en los ajustes",
-      "Al conectar los auriculares salen en 3D dando vueltas, y luego cada uno va a su anillo de batería",
-      "La bola de Gemini se parece más a la de Siri: es de cristal y, mientras piensa, la rodea un neón de colores",
-      "Las apps con Face ID vuelven a verse normales en «recientes»: taparlas ahí iba mal. Al entrar te siguen pidiendo la cara",
-      "Al abrir el teclado dentro de una app con Face ID, ya no se vuelve a bloquear",
-      "Un ajuste nuevo, «Mismo tamaño de isla que el del iPhone»: cuando está parada, mide lo mismo. Está en «Tamaño y posición»"
-     ],
      "beta": false
     }
    ]
