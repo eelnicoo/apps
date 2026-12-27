@@ -24,21 +24,6 @@
       "En una llamada, toca la isla: además de «Altavoz» y «Colgar», sale «Silenciar». Mientras no te oyen, la isla enseña un micro rojo tachado, y al colgar todo vuelve a su sitio",
       "Al colgar, la isla dice cuánto ha durado la llamada"
      ],
-     "beta": true
-    },
-    {
-     "code": 52,
-     "name": "1.9.6",
-     "file": "apk/IslaIntelligent-1.9.6.apk",
-     "size": 44942667,
-     "sha256": "a94e286ed031cbc4181fb6269146a2d608a73d5388553d6e0b98c4f24c883225",
-     "minSdk": 26,
-     "date": "2026-12-27",
-     "notes": [
-      "En una llamada (de WhatsApp o normal), el Face ID también te reconoce al encender el móvil: miras, deslizas y entras",
-      "Mientras te están llamando no mira, y en una videollamada espera a que la cámara quede libre para no cortarte la imagen",
-      "Cuando sale el bloqueo de Android en vez de Bloqueo Intelligent, al deslizar también se pone el PIN solo"
-     ],
      "beta": false
     }
    ]
