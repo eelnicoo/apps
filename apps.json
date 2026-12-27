@@ -12,6 +12,21 @@
    ],
    "releases": [
     {
+     "code": 53,
+     "name": "1.9.7",
+     "file": "apk/IslaIntelligent-1.9.7.apk",
+     "size": 44942667,
+     "sha256": "81384ab8bb6739b90ce9d0d45d19c5724b0d5abaff09fc8705aa1f46886783e7",
+     "minSdk": 26,
+     "date": "2026-12-27",
+     "notes": [
+      "Tres cosas a la vez, cada una en su burbuja: por ejemplo, la llamada, un temporizador y la música",
+      "En una llamada, toca la isla: además de «Altavoz» y «Colgar», sale «Silenciar». Mientras no te oyen, la isla enseña un micro rojo tachado, y al colgar todo vuelve a su sitio",
+      "Al colgar, la isla dice cuánto ha durado la llamada"
+     ],
+     "beta": true
+    },
+    {
      "code": 52,
      "name": "1.9.6",
      "file": "apk/IslaIntelligent-1.9.6.apk",
