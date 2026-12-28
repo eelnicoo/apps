@@ -12,17 +12,18 @@
    ],
    "releases": [
     {
-     "code": 55,
-     "name": "1.9.9",
-     "file": "apk/IslaIntelligent-1.9.9.apk",
-     "size": 44959051,
-     "sha256": "d05a95e18d2ec4e00cd638e676a1807449701384125fb915939a8adb2d9e2a0a",
+     "code": 56,
+     "name": "1.9.10",
+     "file": "apk/IslaIntelligent-1.9.10.apk",
+     "size": 44959063,
+     "sha256": "196025262922d87887419f845e35dcf7d1d69323a1ef5d64bf6aeffdf270606f",
      "minSdk": 26,
      "date": "2026-12-28",
      "notes": [
-      "En el bloqueo, la luz del Face ID ya no se enciende sola: a oscuras sale el botón «Luz» en la isla y la enciendes tú. Si con la primera no basta, otro toque da más",
+      "La luz del Face ID ya no se enciende sola, ni en el bloqueo ni al abrir tus apps con Face ID: a oscuras sale el botón «Luz» en la isla y la enciendes tú. Si con la primera no basta, otro toque da más",
+      "En tus apps, si no quieres la luz, a los pocos segundos sale también lo de la huella o el PIN. Estar a oscuras ya no cuenta como fallo",
       "En el bolsillo: si el móvil está tapado, deja de mirar enseguida, sin luz, sin botón y sin vibrar. Al sacarlo, vuelve a mirarte",
-      "¿La prefieres automática? En la app de la isla, Face ID → «La luz, con un botón». En las apps con Face ID se sigue encendiendo sola"
+      "¿La prefieres automática? En la app de la isla, Face ID → «La luz, con un botón»"
      ],
      "beta": true
     },
