@@ -25,20 +25,6 @@
       "En el bolsillo: si el móvil está tapado, deja de mirar enseguida, sin luz, sin botón y sin vibrar. Al sacarlo, vuelve a mirarte",
       "¿La prefieres automática? En la app de la isla, Face ID → «La luz, con un botón»"
      ],
-     "beta": true
-    },
-    {
-     "code": 54,
-     "name": "1.9.8",
-     "file": "apk/IslaIntelligent-1.9.8.apk",
-     "size": 44942667,
-     "sha256": "04b2c91d4517e1eda3dd95249312aacb7be40eb453b00dfa5894f384cbc0e3fc",
-     "minSdk": 26,
-     "date": "2026-12-27",
-     "notes": [
-      "Al cambiar de modo con Marea, la isla pone justo el que has elegido: «Sonido», «Vibración» o «Silencio». Antes, con «Silencio», ponía «Vibración»",
-      "También avisa al pasar de vibración a silencio, y al revés"
-     ],
      "beta": false
     }
    ]
