@@ -134,20 +134,6 @@
      "notes": [
       "La vibración «iPhone» descansa un segundo antes de volver a empezar, después de los dos toques"
      ],
-     "beta": true
-    },
-    {
-     "code": 44,
-     "name": "1.12.7",
-     "file": "apk/Telefono-1.12.7.apk",
-     "size": 25172373,
-     "sha256": "72b971516efd31e00cb86c93489b76059a5965c945ca7198c24dd4cccdf48bd7",
-     "minSdk": 34,
-     "date": "2026-12-27",
-     "notes": [
-      "El botón de deslizar para contestar es más grande y se agarra mejor",
-      "Al deslizarlo ya no salta el gesto de «atrás» de Android"
-     ],
      "beta": false
     }
    ]
