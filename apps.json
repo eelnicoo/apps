@@ -124,6 +124,19 @@
    ],
    "releases": [
     {
+     "code": 45,
+     "name": "1.12.8",
+     "file": "apk/Telefono-1.12.8.apk",
+     "size": 25172373,
+     "sha256": "bc80a710b5511bd6ae6e31740a396e4d637f42e61570eab15435925a0ebb6d35",
+     "minSdk": 34,
+     "date": "2026-12-31",
+     "notes": [
+      "La vibración «iPhone» descansa un segundo antes de volver a empezar, después de los dos toques"
+     ],
+     "beta": true
+    },
+    {
      "code": 44,
      "name": "1.12.7",
      "file": "apk/Telefono-1.12.7.apk",
