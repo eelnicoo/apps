@@ -41,6 +41,21 @@
    ],
    "releases": [
     {
+     "code": 33,
+     "name": "2.14.0",
+     "file": "apk/BloqueoIntelligent-2.14.0.apk",
+     "size": 3072341,
+     "sha256": "e760da6fa2f4ed23f07a113730cdbd504259f481b9b79e2206963300dc4e6e0c",
+     "minSdk": 26,
+     "date": "2026-12-31",
+     "notes": [
+      "Cámara con doble pulsación del botón de encendido: con el móvil desbloqueado se abre directamente, sin que se apague ni se bloquee",
+      "Se activa en los ajustes, en «Doble pulsación del botón de encendido». Hace falta la app Shizuku, solo esa vez",
+      "Con ello puesto, una sola pulsación tarda 0,3 segundos más en apagar la pantalla"
+     ],
+     "beta": true
+    },
+    {
      "code": 32,
      "name": "2.13.5",
      "file": "apk/BloqueoIntelligent-2.13.5.apk",
